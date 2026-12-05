@@ -1,9 +1,15 @@
-Python file-handling modes include
-r (read),
-w (write, replacing existing content), 
-a (append), 
-and x (create a new file, failing if it already exists). 
-Add b for binary files or t for text files (the default), 
-and + to allow both reading 
-and writing—for example, r+, w+b, 
-or a+t.
+"""Python file-handling modes.
+
+Basic modes:
+- r: Read a file.
+- w: Write to a file, replacing its existing content.
+- a: Append to a file.
+- x: Create a new file; fail if it already exists.
+
+Mode modifiers:
+- b: Open a file in binary mode.
+- t: Open a file in text mode (the default).
+- +: Allow both reading and writing.
+
+Examples: r+, w+b, a+t.
+"""
