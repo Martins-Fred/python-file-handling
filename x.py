@@ -1,3 +1,5 @@
-file = open("coding.txt", "x")
-content = file.write("I like programming!")
+file = open("coding.txt", "r")
+content = file.read()
+print(content)
 file.close()
+
